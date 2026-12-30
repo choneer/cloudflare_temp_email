@@ -25,6 +25,10 @@ ENABLE_RAW_MAIL_CHUNKS = true
 ENABLE_CHECK_JUNK_MAIL = true
 ENABLE_AI_EMAIL_EXTRACT = true
 AI_EXTRACT_MODE = "local"
+ENABLE_MAIL_PROCESSING = true
+MAIL_PROCESSING_PROVIDER = "workers-ai"
+ENABLE_AI_SEND_REVIEW = true
+AI_SEND_REVIEW_PROVIDER = "workers-ai"
 
 [[d1_databases]]
 binding = "DB"
@@ -40,3 +44,6 @@ enabled = true
 
 [observability.logs]
 enabled = true
+
+[ai]
+binding = "AI"
