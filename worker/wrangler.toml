@@ -1,0 +1,25 @@
+name = "tmpgmail"
+main = "src/worker.ts"
+compatibility_date = "2026-04-04"
+compatibility_flags = [ "nodejs_compat" ]
+keep_vars = true
+routes = [
+	{ pattern = "tmpgmail.choner.eu.org", custom_domain = true },
+]
+
+[vars]
+DEFAULT_LANG = "zh"
+TITLE = "临时邮箱"
+PREFIX = "tmp"
+DEFAULT_DOMAINS = ["choner.asia", "edu.choner.asia", "work.choner.asia", "choner.cn", "edu.choner.cn", "work.choner.cn", "choner.eu.org", "edu.choner.eu.org", "work.choner.eu.org", "choner.online", "edu.choner.online", "work.choner.online", "choner.xin", "edu.choner.xin", "work.choner.xin"]
+DOMAINS = ["choner.asia", "edu.choner.asia", "work.choner.asia", "choner.cn", "edu.choner.cn", "work.choner.cn", "choner.eu.org", "edu.choner.eu.org", "work.choner.eu.org", "choner.online", "edu.choner.online", "work.choner.online", "choner.xin", "edu.choner.xin", "work.choner.xin"]
+RANDOM_SUBDOMAIN_DOMAINS = ["choner.asia", "choner.eu.org"]
+ENABLE_USER_CREATE_EMAIL = true
+ENABLE_USER_DELETE_EMAIL = false
+ENABLE_AUTO_REPLY = false
+BLACK_LIST = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tmpgmail"
+database_id = "ee3caf3f-94ca-4aaf-aafe-90ca72b4a684"
