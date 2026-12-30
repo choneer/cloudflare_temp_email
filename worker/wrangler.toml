@@ -23,3 +23,7 @@ BLACK_LIST = ""
 binding = "DB"
 database_name = "tmpgmail"
 database_id = "ee3caf3f-94ca-4aaf-aafe-90ca72b4a684"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "82392039389a4f3b8d734b410278c80e"
