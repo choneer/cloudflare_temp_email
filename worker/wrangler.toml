@@ -19,6 +19,7 @@ ENABLE_USER_DELETE_EMAIL = false
 ENABLE_AUTO_REPLY = false
 BLACK_LIST = ""
 DEFAULT_SEND_BALANCE = 33
+ENABLE_MAIL_GZIP = true
 
 [[d1_databases]]
 binding = "DB"
