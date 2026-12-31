@@ -10,7 +10,7 @@ routes = [
 [vars]
 DEFAULT_LANG = "zh"
 TITLE = "临时邮箱"
-PREFIX = "tmp"
+PREFIX = ""
 DEFAULT_DOMAINS = ["choner.asia", "edu.choner.asia", "work.choner.asia", "choner.cn", "edu.choner.cn", "work.choner.cn", "choner.eu.org", "edu.choner.eu.org", "work.choner.eu.org", "choner.online", "edu.choner.online", "work.choner.online", "choner.xin", "edu.choner.xin", "work.choner.xin"]
 DOMAINS = ["choner.asia", "edu.choner.asia", "work.choner.asia", "choner.cn", "edu.choner.cn", "work.choner.cn", "choner.eu.org", "edu.choner.eu.org", "work.choner.eu.org", "choner.online", "edu.choner.online", "work.choner.online", "choner.xin", "edu.choner.xin", "work.choner.xin"]
 RANDOM_SUBDOMAIN_DOMAINS = ["choner.asia", "choner.eu.org"]
